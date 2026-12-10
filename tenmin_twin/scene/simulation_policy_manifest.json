@@ -1,0 +1,487 @@
+{
+  "environment_uuid": "cc800fa5-6692-4a4f-8bbe-3b8bb9096209",
+  "generated_at": "2026-12-05T07:36:13.037973+00:00",
+  "policies": [
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "the-robot-studio/so101",
+      "asset_uuid": "89696429-d5d7-4243-85be-ac0d3c148044",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "SO-101 Packer",
+      "twin_uuid": "a23ed7d8-7000-4ba8-af0e-f4d9ea509720",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    },
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "cyberwave/standard-cam",
+      "asset_uuid": "6bce0a96-860f-4fa0-994c-f78f64cc1fc3",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Overhead QC Camera",
+      "twin_uuid": "6371a00a-97ab-4515-a375-ab827e5bab3d",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    }
+  ],
+  "procedural_primitives": [
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__floor__0",
+      "dynamic": false,
+      "external_id": "floor",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.335
+      },
+      "body_name": "procedural__packing_table__0",
+      "dynamic": false,
+      "external_id": "packing_table",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__pad_milk__0",
+      "dynamic": false,
+      "external_id": "pad_milk",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__pad_chips__0",
+      "dynamic": false,
+      "external_id": "pad_chips",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__pad_soap__0",
+      "dynamic": false,
+      "external_id": "pad_soap",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__pad_wrong__0",
+      "dynamic": false,
+      "external_id": "pad_wrong",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__sku_milk__0",
+      "dynamic": true,
+      "external_id": "sku_milk",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__sku_chips__0",
+      "dynamic": true,
+      "external_id": "sku_chips",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__sku_soap__0",
+      "dynamic": true,
+      "external_id": "sku_soap",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__sku_wrong__0",
+      "dynamic": true,
+      "external_id": "sku_wrong",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__tote_base__0",
+      "dynamic": false,
+      "external_id": "tote_base",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__tote_wall_n__0",
+      "dynamic": false,
+      "external_id": "tote_wall_n",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__tote_wall_s__0",
+      "dynamic": false,
+      "external_id": "tote_wall_s",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__tote_wall_e__0",
+      "dynamic": false,
+      "external_id": "tote_wall_e",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__tote_wall_w__0",
+      "dynamic": false,
+      "external_id": "tote_wall_w",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__reject_base__0",
+      "dynamic": false,
+      "external_id": "reject_base",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__reject_wall_n__0",
+      "dynamic": false,
+      "external_id": "reject_wall_n",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__reject_wall_s__0",
+      "dynamic": false,
+      "external_id": "reject_wall_s",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__reject_wall_e__0",
+      "dynamic": false,
+      "external_id": "reject_wall_e",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__reject_wall_w__0",
+      "dynamic": false,
+      "external_id": "reject_wall_w",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.45,
+        "y": 9.1e-08,
+        "z": 0.0
+      },
+      "body_name": "procedural__shelf_dairy__0",
+      "dynamic": false,
+      "external_id": "shelf_dairy",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.45,
+        "y": 9.1e-08,
+        "z": 0.0
+      },
+      "body_name": "procedural__shelf_snacks__0",
+      "dynamic": false,
+      "external_id": "shelf_snacks",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.45,
+        "y": 9.1e-08,
+        "z": 0.0
+      },
+      "body_name": "procedural__shelf_personal__0",
+      "dynamic": false,
+      "external_id": "shelf_personal",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__qc_ring__0",
+      "dynamic": false,
+      "external_id": "qc_ring",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__qc_pad__0",
+      "dynamic": false,
+      "external_id": "qc_pad",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__dispatch_conveyor__0",
+      "dynamic": false,
+      "external_id": "dispatch_conveyor",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__packed_tote_1__0",
+      "dynamic": false,
+      "external_id": "packed_tote_1",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__packed_tote_2__0",
+      "dynamic": false,
+      "external_id": "packed_tote_2",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__lane_n__0",
+      "dynamic": false,
+      "external_id": "lane_n",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__lane_s__0",
+      "dynamic": false,
+      "external_id": "lane_s",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__lane_e__0",
+      "dynamic": false,
+      "external_id": "lane_e",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__lane_w__0",
+      "dynamic": false,
+      "external_id": "lane_w",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.51
+      },
+      "body_name": "procedural__pallet_a__0",
+      "dynamic": true,
+      "external_id": "pallet_a",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.51
+      },
+      "body_name": "procedural__pallet_b__0",
+      "dynamic": true,
+      "external_id": "pallet_b",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.38,
+        "y": 0.165,
+        "z": 0.1
+      },
+      "body_name": "procedural__stock_stack__0",
+      "dynamic": true,
+      "external_id": "stock_stack",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.33
+      },
+      "body_name": "procedural__picker_cart__0",
+      "dynamic": true,
+      "external_id": "picker_cart",
+      "fixed_base": false
+    }
+  ],
+  "runtime_kind": "simulation",
+  "sha256": "1e9d71000d9af08807167cc40d8d7d6f6c7b1a913e3f5d21698ef3c206a486c0",
+  "simulation_backend": "mujoco",
+  "twin_root_anchors": {},
+  "version": "simulation_policy_manifest.v1"
+}

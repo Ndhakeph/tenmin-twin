@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="env_cc800fa5-6692-4a4f-8bbe-3b8bb9096209">
+  <compiler angle="radian" autolimits="true" assetdir="assets" />
+  <option integrator="implicitfast" noslip_iterations="10" />
+  <default>
+    <default class="robot">
+      <default class="motor">
+        <joint />
+        <motor gear="1" />
+      </default>
+      <default class="visual">
+        <geom contype="0" conaffinity="0" group="2" density="0" />
+      </default>
+      <default class="collision">
+        <geom condim="3" contype="1" conaffinity="1" priority="1" group="3" solref="0.02 1" solimp="0.7 0.9 0.02" friction="0.6 0.005 0.005" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <material name="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+    <material name="a23ed7d870004ba8af0ef4d9ea509720__sts3215" rgba="0.1 0.1 0.1 1.0" />
+    <material name="6371a00a97ab4515a375ab827e5bab3d__gray" rgba="0.8 0.8 0.8 1.0" />
+    <material name="procedural__floor__0_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__packing_table__0_material" rgba="0.8862745098039215 0.9098039215686274 0.9411764705882353 1.0" />
+    <material name="procedural__packing_table__1_material" rgba="0.8862745098039215 0.9098039215686274 0.9411764705882353 1.0" />
+    <material name="procedural__packing_table__2_material" rgba="0.8862745098039215 0.9098039215686274 0.9411764705882353 1.0" />
+    <material name="procedural__packing_table__3_material" rgba="0.8862745098039215 0.9098039215686274 0.9411764705882353 1.0" />
+    <material name="procedural__packing_table__4_material" rgba="0.8862745098039215 0.9098039215686274 0.9411764705882353 1.0" />
+    <material name="procedural__pad_milk__0_material" rgba="0.058823529411764705 0.09019607843137255 0.16470588235294117 1.0" />
+    <material name="procedural__pad_chips__0_material" rgba="0.058823529411764705 0.09019607843137255 0.16470588235294117 1.0" />
+    <material name="procedural__pad_soap__0_material" rgba="0.058823529411764705 0.09019607843137255 0.16470588235294117 1.0" />
+    <material name="procedural__pad_wrong__0_material" rgba="0.4980392156862745 0.11372549019607843 0.11372549019607843 1.0" />
+    <material name="procedural__sku_milk__0_material" rgba="0.9725490196078431 0.9803921568627451 0.9882352941176471 1.0" />
+    <material name="procedural__sku_chips__0_material" rgba="0.9803921568627451 0.8 0.08235294117647059 1.0" />
+    <material name="procedural__sku_soap__0_material" rgba="0.1450980392156863 0.38823529411764707 0.9215686274509803 1.0" />
+    <material name="procedural__sku_wrong__0_material" rgba="0.8627450980392157 0.14901960784313725 0.14901960784313725 1.0" />
+    <material name="procedural__tote_base__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__tote_wall_n__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__tote_wall_s__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__tote_wall_e__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__tote_wall_w__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__reject_base__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__reject_wall_n__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__reject_wall_s__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__reject_wall_e__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__reject_wall_w__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__shelf_dairy__0_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_dairy__1_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_dairy__2_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_dairy__3_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_dairy__4_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_dairy__5_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__shelf_snacks__0_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_snacks__1_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_snacks__2_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_snacks__3_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_snacks__4_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_snacks__5_material" rgba="0.996078431372549 0.9529411764705882 0.7803921568627451 1.0" />
+    <material name="procedural__shelf_personal__0_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__shelf_personal__1_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__shelf_personal__2_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__shelf_personal__3_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__shelf_personal__4_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__shelf_personal__5_material" rgba="0.8588235294117647 0.9176470588235294 0.996078431372549 1.0" />
+    <material name="procedural__qc_ring__0_material" rgba="0.13333333333333333 0.8274509803921568 0.9333333333333333 1.0" />
+    <material name="procedural__qc_pad__0_material" rgba="0.043137254901960784 0.07058823529411765 0.12549019607843137 1.0" />
+    <material name="procedural__dispatch_conveyor__0_material" rgba="0.12156862745098039 0.1607843137254902 0.21568627450980393 1.0" />
+    <material name="procedural__packed_tote_1__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__packed_tote_2__0_material" rgba="0.08235294117647059 0.5019607843137255 0.23921568627450981 1.0" />
+    <material name="procedural__lane_n__0_material" rgba="0.9803921568627451 0.8 0.08235294117647059 1.0" />
+    <material name="procedural__lane_s__0_material" rgba="0.9803921568627451 0.8 0.08235294117647059 1.0" />
+    <material name="procedural__lane_e__0_material" rgba="0.9803921568627451 0.8 0.08235294117647059 1.0" />
+    <material name="procedural__lane_w__0_material" rgba="0.9803921568627451 0.8 0.08235294117647059 1.0" />
+    <material name="procedural__pallet_a__0_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__pallet_a__1_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__pallet_a__2_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__pallet_a__3_material" rgba="0.8784313725490196 0.9490196078431372 0.996078431372549 1.0" />
+    <material name="procedural__pallet_b__0_material" rgba="0.9921568627450981 0.9019607843137255 0.5411764705882353 1.0" />
+    <material name="procedural__pallet_b__1_material" rgba="0.9921568627450981 0.9019607843137255 0.5411764705882353 1.0" />
+    <material name="procedural__pallet_b__2_material" rgba="0.9921568627450981 0.9019607843137255 0.5411764705882353 1.0" />
+    <material name="procedural__pallet_b__3_material" rgba="0.9921568627450981 0.9019607843137255 0.5411764705882353 1.0" />
+    <material name="procedural__stock_stack__0_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__1_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__2_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__3_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__4_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__5_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__6_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__7_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__8_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__9_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__10_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__stock_stack__11_material" rgba="0.7490196078431373 0.8588235294117647 0.996078431372549 1.0" />
+    <material name="procedural__picker_cart__0_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__1_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__2_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__3_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__4_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__5_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__6_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__7_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__8_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__9_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__10_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="procedural__picker_cart__11_material" rgba="0.9764705882352941 0.45098039215686275 0.08627450980392157 1.0" />
+    <material name="cyberwave_ground_plane_material" rgba="0.3 0.3 0.3 1.0" />
+    <mesh name="base_motor_holder_so101_v1" file="base_motor_holder_so101_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="base_so101_v2" file="base_so101_v2.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="sts3215_03a_v1" file="sts3215_03a_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="waveshare_mounting_plate_so101_v2" file="waveshare_mounting_plate_so101_v2.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="motor_holder_so101_base_v1" file="motor_holder_so101_base_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="rotation_pitch_so101_v1" file="rotation_pitch_so101_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="upper_arm_so101_v1" file="upper_arm_so101_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="under_arm_so101_v1" file="under_arm_so101_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="motor_holder_so101_wrist_v1" file="motor_holder_so101_wrist_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="sts3215_03a_no_horn_v1" file="sts3215_03a_no_horn_v1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="wrist_roll_pitch_so101_v2" file="wrist_roll_pitch_so101_v2.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="wrist_roll_follower_so101_v1" file="wrist_roll_follower_so101_v1.stl" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="moving_jaw_so101_v1" file="moving_jaw_so101_v1.stl" scale="1.0 1.0 1.0" inertia="shell" />
+  </asset>
+  <worldbody>
+    <body name="a23ed7d870004ba8af0ef4d9ea509720__base" pos="-0.3 0.0 0.77" quat="0.7071068 0.0 0.0 0.7071068">
+      <inertial mass="0.147" pos="0.020739 0.00204287 0.065966" fullinertia="0.000136117 0.000114686 0.000130364 4.59787e-07 9.75275e-08 -4.97151e-06" />
+      <geom group="2" pos="0.0206915 0.0221255 0.0300817" quat="0.7071054825112363 0.7071080798594735 7.80492270858741e-16 8.6810613718888985e-16" class="visual" contype="0" conaffinity="0" type="mesh" mesh="base_motor_holder_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+      <geom group="2" pos="0.0207909 0.0221255 0.0300817" quat="0.7071054825112363 0.7071080798594735 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="base_so101_v2" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+      <geom group="2" pos="0.0207909 -0.0105745 0.0761817" quat="0.7071054825112363 -7.68999944982027e-16 7.886289787032172e-16 -0.7071080798594735" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+      <geom group="2" pos="0.0205915 0.0467435 0.0798817" quat="0.7071054825112363 0.7071080798594735 -3.479001907991898e-15 5.12761596206402e-15" class="visual" contype="0" conaffinity="0" type="mesh" mesh="waveshare_mounting_plate_so101_v2" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+      <geom group="3" pos="0.0206915 0.0221255 0.0300817" quat="0.7071054825112363 0.7071080798594735 7.80492270858741e-16 8.6810613718888985e-16" class="collision" type="mesh" mesh="base_motor_holder_so101_v1" contype="1" conaffinity="1" />
+      <geom group="3" pos="0.0207909 0.0221255 0.0300817" quat="0.7071054825112363 0.7071080798594735 0.0 0.0" class="collision" type="mesh" mesh="base_so101_v2" contype="1" conaffinity="1" />
+      <geom group="3" pos="0.0207909 -0.0105745 0.0761817" quat="0.7071054825112363 -7.68999944982027e-16 7.886289787032172e-16 -0.7071080798594735" class="collision" type="mesh" mesh="sts3215_03a_v1" contype="1" conaffinity="1" />
+      <geom group="3" pos="0.0205915 0.0467435 0.0798817" quat="0.7071054825112363 0.7071080798594735 -3.479001907991898e-15 5.12761596206402e-15" class="collision" type="mesh" mesh="waveshare_mounting_plate_so101_v2" contype="1" conaffinity="1" />
+      <body name="a23ed7d870004ba8af0ef4d9ea509720__shoulder" pos="0.0207909 -0.0230745 0.0948817" quat="9.381839453951778e-07 -0.7071054825106139 -0.7071080798588512 9.381873919704329e-07">
+        <joint name="a23ed7d870004ba8af0ef4d9ea509720___1" type="hinge" axis="0.0 0.0 1.0" range="-1.91986 1.91986" damping="0.1" frictionloss="0.1" armature="0.1" />
+        <inertial mass="0.100006" pos="-0.0307604 -1.66727e-05 -0.0252713" fullinertia="8.3759e-05 8.10403e-05 2.39783e-05 7.55525e-08 -1.16342e-06 1.54663e-07" />
+        <geom group="2" pos="-0.0303992 0.000422241 -0.0417" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+        <geom group="2" pos="-0.0675992 -0.000177759 0.0158499" quat="0.4999981633974483 0.49999999999662686 -0.49999999999662686 0.5000018366025516" class="visual" contype="0" conaffinity="0" type="mesh" mesh="motor_holder_so101_base_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+        <geom group="2" pos="0.0122008 2.22413e-05 0.0464" quat="0.7071054825112363 -0.7071080798594735 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rotation_pitch_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+        <geom group="3" pos="-0.0303992 0.000422241 -0.0417" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516" class="collision" type="mesh" mesh="sts3215_03a_v1" contype="1" conaffinity="1" />
+        <geom group="3" pos="-0.0675992 -0.000177759 0.0158499" quat="0.4999981633974483 0.49999999999662686 -0.49999999999662686 0.5000018366025516" class="collision" type="mesh" mesh="motor_holder_so101_base_v1" contype="1" conaffinity="1" />
+        <geom group="3" pos="0.0122008 2.22413e-05 0.0464" quat="0.7071054825112363 -0.7071080798594735 0.0 0.0" class="collision" type="mesh" mesh="rotation_pitch_so101_v1" contype="1" conaffinity="1" />
+        <body name="a23ed7d870004ba8af0ef4d9ea509720__upper_arm" pos="-0.0303992 -0.0182778 -0.0542" quat="0.4999981633974483 -0.49999999999662686 -0.49999999999662686 -0.5000018366025516">
+          <joint name="a23ed7d870004ba8af0ef4d9ea509720___2" type="hinge" axis="0.0 0.0 1.0" range="-1.74533 1.74533" damping="0.1" frictionloss="0.1" armature="0.1" />
+          <inertial mass="0.103" pos="-0.0898471 -0.00838224 0.0184089" fullinertia="4.08002e-05 0.000147318 0.000142487 -1.97819e-05 -4.03016e-08 8.97326e-09" />
+          <geom group="2" pos="-0.11257 -0.0155 0.0187" quat="9.381839453657387e-07 -0.7071054825106139 0.7071080798588512 -9.381873919998719e-07" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+          <geom group="2" pos="-0.065085 0.012 0.0182" quat="1.3267948966775328e-06 0.9999999999991198 -6.206826134351299e-38 4.678059999995883e-32" class="visual" contype="0" conaffinity="0" type="mesh" mesh="upper_arm_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+          <geom group="3" pos="-0.11257 -0.0155 0.0187" quat="9.381839453657387e-07 -0.7071054825106139 0.7071080798588512 -9.381873919998719e-07" class="collision" type="mesh" mesh="sts3215_03a_v1" contype="1" conaffinity="1" />
+          <geom group="3" pos="-0.065085 0.012 0.0182" quat="1.3267948966775328e-06 0.9999999999991198 -6.206826134351299e-38 4.678059999995883e-32" class="collision" type="mesh" mesh="upper_arm_so101_v1" contype="1" conaffinity="1" />
+          <body name="a23ed7d870004ba8af0ef4d9ea509720__lower_arm" pos="-0.11257 -0.028 2.46331e-16" quat="0.7071054825112363 -6.378480768639785e-16 -2.3060707759503846e-16 0.7071080798594735">
+            <joint name="a23ed7d870004ba8af0ef4d9ea509720___3" type="hinge" axis="0.0 0.0 1.0" range="-1.74533 1.5708" damping="0.1" frictionloss="0.1" armature="0.1" />
+            <inertial mass="0.104" pos="-0.0980701 0.00324376 0.0182831" fullinertia="2.87438e-05 0.000159844 0.00014529 7.41152e-06 1.26409e-06 -4.90188e-08" />
+            <geom group="2" pos="-0.0648499 -0.032 0.0182" quat="1.3267948966775328e-06 -0.9999999999991198 -1.9721499999982641e-31 2.6166385554825964e-37" class="visual" contype="0" conaffinity="0" type="mesh" mesh="under_arm_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+            <geom group="2" pos="-0.0648499 -0.032 0.018" quat="1.3267948966775328e-06 -0.9999999999991198 -3.9442736002675227e-31 2.3665855233262914e-30" class="visual" contype="0" conaffinity="0" type="mesh" mesh="motor_holder_so101_wrist_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+            <geom group="2" pos="-0.1224 0.0052 0.0187" quat="1.758594462849548e-12 -1.3267948966763673e-06 0.9999999999982396 -1.3267948966763673e-06" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+            <geom group="3" pos="-0.0648499 -0.032 0.0182" quat="1.3267948966775328e-06 -0.9999999999991198 -1.9721499999982641e-31 2.6166385554825964e-37" class="collision" type="mesh" mesh="under_arm_so101_v1" contype="1" conaffinity="1" />
+            <geom group="3" pos="-0.0648499 -0.032 0.018" quat="1.3267948966775328e-06 -0.9999999999991198 -3.9442736002675227e-31 2.3665855233262914e-30" class="collision" type="mesh" mesh="motor_holder_so101_wrist_v1" contype="1" conaffinity="1" />
+            <geom group="3" pos="-0.1224 0.0052 0.0187" quat="1.758594462849548e-12 -1.3267948966763673e-06 0.9999999999982396 -1.3267948966763673e-06" class="collision" type="mesh" mesh="sts3215_03a_v1" contype="1" conaffinity="1" />
+            <body name="a23ed7d870004ba8af0ef4d9ea509720__wrist" pos="-0.1349 0.0052 1.65232e-16" quat="0.7071054825112363 2.1600660094999876e-15 -1.3619626877340945e-16 -0.7071080798594735">
+              <joint name="a23ed7d870004ba8af0ef4d9ea509720___4" type="hinge" axis="0.0 0.0 1.0" range="-1.65806 1.65806" damping="0.1" frictionloss="0.1" armature="0.1" />
+              <inertial mass="0.079" pos="-0.000103312 -0.0386143 0.0281156" fullinertia="3.68263e-05 2.5391e-05 2.1e-05 1.7893e-08 -5.28128e-08 3.6412e-06" />
+              <geom group="2" pos="5.55112e-17 -0.0424 0.0306" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_no_horn_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+              <geom group="2" pos="0.0 -0.028 0.0181" quat="0.4999981633974483 -0.49999999999662686 -0.49999999999662686 -0.5000018366025516" class="visual" contype="0" conaffinity="0" type="mesh" mesh="wrist_roll_pitch_so101_v2" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+              <geom group="3" pos="5.55112e-17 -0.0424 0.0306" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516" class="collision" type="mesh" mesh="sts3215_03a_no_horn_v1" contype="1" conaffinity="1" />
+              <geom group="3" pos="0.0 -0.028 0.0181" quat="0.4999981633974483 -0.49999999999662686 -0.49999999999662686 -0.5000018366025516" class="collision" type="mesh" mesh="wrist_roll_pitch_so101_v2" contype="1" conaffinity="1" />
+              <body name="a23ed7d870004ba8af0ef4d9ea509720__gripper" pos="0.0 -0.0611 0.0181" quat="9.050176421647001e-07 9.71353573374498e-07 0.7071080798588064 0.7071054825106571">
+                <joint name="a23ed7d870004ba8af0ef4d9ea509720___5" type="hinge" axis="0.0 0.0 1.0" range="-2.79253 2.79253" damping="0.1" frictionloss="0.1" armature="0.1" />
+                <inertial mass="0.087" pos="0.000213627 0.000245138 -0.025187" fullinertia="2.75087e-05 4.33657e-05 3.45059e-05 -3.35241e-07 -5.7352e-06 -5.17847e-08" />
+                <geom group="2" pos="0.0077 0.0001 -0.0234" quat="0.7071054825112363 -0.7071080798594735 4.866950315150482e-15 -4.906184711737623e-15" class="visual" contype="0" conaffinity="0" type="mesh" mesh="sts3215_03a_v1" material="a23ed7d870004ba8af0ef4d9ea509720__sts3215" />
+                <geom group="2" pos="5.55112e-17 -0.000218214 0.000949706" quat="1.3267948966775328e-06 -0.9999999999991198 -3.2236428434226965e-23 -2.7755599999981656e-17" class="visual" contype="0" conaffinity="0" type="mesh" mesh="wrist_roll_follower_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+                <geom group="3" pos="0.0077 0.0001 -0.0234" quat="0.7071054825112363 -0.7071080798594735 4.866950315150482e-15 -4.906184711737623e-15" class="collision" type="mesh" mesh="sts3215_03a_v1" contype="1" conaffinity="1" priority="2" solref="0.01 1.0" solimp="0.95 0.99 0.001" />
+                <geom group="3" name="a23ed7d870004ba8af0ef4d9ea509720__fixed_finger_pad" pos="-0.0165 0.0 -0.0745" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.0075 0.008 0.0295" contype="1" conaffinity="1" priority="2" solref="0.01 1.0" solimp="0.95 0.99 0.001" />
+                <geom group="3" name="a23ed7d870004ba8af0ef4d9ea509720__palm" pos="-0.014 0.0 -0.0225" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.021 0.024 0.0225" contype="1" conaffinity="1" priority="2" solref="0.01 1.0" solimp="0.95 0.99 0.001" />
+                <body name="a23ed7d870004ba8af0ef4d9ea509720__jaw" pos="0.0202 0.0188 -0.0234" quat="0.7071054825112363 0.7071080798594735 -4.920379969915909e-15 -4.884009037843754e-15">
+                  <joint name="a23ed7d870004ba8af0ef4d9ea509720___6" type="hinge" axis="0.0 0.0 1.0" range="-0.174533 1.74533" damping="0.1" frictionloss="0.1" armature="0.1" />
+                  <inertial mass="0.012" pos="-0.00157495 -0.0300244 0.0192755" fullinertia="6.61427e-06 1.89032e-06 5.28738e-06 -3.19807e-07 -5.90717e-09 -1.09945e-07" />
+                  <geom group="2" pos="-5.55112e-17 -1.94746e-17 0.0189" quat="1.0 4.765725e-17 -2.330465e-24 1.1106355312125e-40" class="visual" contype="0" conaffinity="0" type="mesh" mesh="moving_jaw_so101_v1" material="a23ed7d870004ba8af0ef4d9ea509720___3d_printed" />
+                  <geom group="3" name="a23ed7d870004ba8af0ef4d9ea509720__moving_finger_pad" pos="-0.00225 -0.054 0.0185" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.00625 0.028 0.0075" contype="1" conaffinity="1" priority="2" solref="0.01 1.0" solimp="0.95 0.99 0.001" />
+                  <geom group="3" name="a23ed7d870004ba8af0ef4d9ea509720__jaw_root" pos="0.0 -0.008 0.019" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.01 0.018 0.024" contype="1" conaffinity="1" priority="2" solref="0.01 1.0" solimp="0.95 0.99 0.001" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="6371a00a97ab4515a375ab827e5bab3d__generic_camera_link" pos="-0.17 0.0 1.35" quat="0.7071068 0.0 0.7071068 0.0">
+      <inertial mass="0.1" pos="0.0 0.0 0.0" diaginertia="0.0001 0.0001 0.0001" />
+      <geom group="2" pos="0.0064 -0.0001 0.0171" quat="0.5158 0.4848 0.5001 0.4988" class="visual" contype="0" conaffinity="0" type="box" size="0.0162 0.0169 0.0379" material="6371a00a97ab4515a375ab827e5bab3d__gray" />
+      <geom group="3" pos="0.0064 -0.0001 0.0171" quat="0.5158 0.4848 0.5001 0.4988" class="collision" type="box" size="0.0162 0.0169 0.0379" contype="1" conaffinity="1" />
+      <camera name="6371a00a97ab4515a375ab827e5bab3d__color_camera" pos="0.034 0.0 0.018" quat="-0.5 -0.5 0.5 0.5" fovy="58.72" />
+    </body>
+    <body name="procedural__floor__0" pos="0.0 0.0 0.01" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="4.0 4.0 0.01" material="procedural__floor__0_material" />
+      <geom group="3" name="procedural__floor__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="4.0 4.0 0.01" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__packing_table__0" pos="0.0 0.0 0.73" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.6 0.4 0.04" material="procedural__packing_table__0_material" />
+      <geom group="3" name="procedural__packing_table__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.6 0.4 0.04" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      <body name="procedural__packing_table__1" pos="-0.57 -0.37 -0.375" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.03 0.03 0.335" material="procedural__packing_table__1_material" />
+        <geom group="3" name="procedural__packing_table__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.03 0.03 0.335" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__packing_table__2" pos="-0.57 0.37 -0.375" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.03 0.03 0.335" material="procedural__packing_table__2_material" />
+        <geom group="3" name="procedural__packing_table__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.03 0.03 0.335" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__packing_table__3" pos="0.57 -0.37 -0.375" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.03 0.03 0.335" material="procedural__packing_table__3_material" />
+        <geom group="3" name="procedural__packing_table__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.03 0.03 0.335" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__packing_table__4" pos="0.57 0.37 -0.375" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.03 0.03 0.335" material="procedural__packing_table__4_material" />
+        <geom group="3" name="procedural__packing_table__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.03 0.03 0.335" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+    </body>
+    <body name="procedural__pad_milk__0" pos="-0.147 0.129 0.771" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.025 0.025 0.001" material="procedural__pad_milk__0_material" />
+    </body>
+    <body name="procedural__pad_chips__0" pos="-0.10499999999999998 0.04499999999999999 0.771" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.025 0.025 0.001" material="procedural__pad_chips__0_material" />
+    </body>
+    <body name="procedural__pad_soap__0" pos="-0.10499999999999998 -0.04499999999999999 0.771" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.025 0.025 0.001" material="procedural__pad_soap__0_material" />
+    </body>
+    <body name="procedural__pad_wrong__0" pos="-0.147 -0.129 0.771" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.025 0.025 0.001" material="procedural__pad_wrong__0_material" />
+    </body>
+    <body name="procedural__sku_milk__0" pos="-0.14699999999999996 0.129 0.787" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__sku_milk__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.02" pos="0.0 0.0 0.0" diaginertia="3e-06 3e-06 3e-06" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.015 0.015 0.015" material="procedural__sku_milk__0_material" />
+      <geom group="3" name="procedural__sku_milk__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.015 0.015 0.015" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__sku_chips__0" pos="-0.105 0.045 0.787" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__sku_chips__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.02" pos="0.0 0.0 0.0" diaginertia="3e-06 3e-06 3e-06" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.015 0.015 0.015" material="procedural__sku_chips__0_material" />
+      <geom group="3" name="procedural__sku_chips__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.015 0.015 0.015" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__sku_soap__0" pos="-0.105 -0.045 0.787" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__sku_soap__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.02" pos="0.0 0.0 0.0" diaginertia="3e-06 3e-06 3e-06" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.015 0.015 0.015" material="procedural__sku_soap__0_material" />
+      <geom group="3" name="procedural__sku_soap__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.015 0.015 0.015" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__sku_wrong__0" pos="-0.14699999999999996 -0.129 0.787" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__sku_wrong__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.02" pos="0.0 0.0 0.0" diaginertia="3e-06 3e-06 3e-06" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.015 0.015 0.015" material="procedural__sku_wrong__0_material" />
+      <geom group="3" name="procedural__sku_wrong__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.015 0.015 0.015" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__tote_base__0" pos="-0.283 0.2 0.773" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.065 0.003" material="procedural__tote_base__0_material" />
+      <geom group="3" name="procedural__tote_base__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.065 0.003" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__tote_wall_n__0" pos="-0.283 0.262 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.003 0.025" material="procedural__tote_wall_n__0_material" />
+      <geom group="3" name="procedural__tote_wall_n__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.003 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__tote_wall_s__0" pos="-0.283 0.138 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.003 0.025" material="procedural__tote_wall_s__0_material" />
+      <geom group="3" name="procedural__tote_wall_s__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.003 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__tote_wall_e__0" pos="-0.221 0.2 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.003 0.065 0.025" material="procedural__tote_wall_e__0_material" />
+      <geom group="3" name="procedural__tote_wall_e__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.003 0.065 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__tote_wall_w__0" pos="-0.345 0.2 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.003 0.065 0.025" material="procedural__tote_wall_w__0_material" />
+      <geom group="3" name="procedural__tote_wall_w__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.003 0.065 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__reject_base__0" pos="-0.283 -0.2 0.773" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.065 0.003" material="procedural__reject_base__0_material" />
+      <geom group="3" name="procedural__reject_base__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.065 0.003" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__reject_wall_n__0" pos="-0.283 -0.138 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.003 0.025" material="procedural__reject_wall_n__0_material" />
+      <geom group="3" name="procedural__reject_wall_n__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.003 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__reject_wall_s__0" pos="-0.283 -0.262 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.065 0.003 0.025" material="procedural__reject_wall_s__0_material" />
+      <geom group="3" name="procedural__reject_wall_s__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.065 0.003 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__reject_wall_e__0" pos="-0.221 -0.2 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.003 0.065 0.025" material="procedural__reject_wall_e__0_material" />
+      <geom group="3" name="procedural__reject_wall_e__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.003 0.065 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__reject_wall_w__0" pos="-0.345 -0.2 0.8010000000000002" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.003 0.065 0.025" material="procedural__reject_wall_w__0_material" />
+      <geom group="3" name="procedural__reject_wall_w__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.003 0.065 0.025" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__shelf_dairy__0" pos="-1.2999980000000002 0.55 0.72" quat="0.7071052811843601 0.0 0.0 0.707108281185553">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_dairy__0_material" />
+      <geom group="3" name="procedural__shelf_dairy__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__shelf_dairy__1" pos="0.9000000000088705 1.8162186310455297e-07 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_dairy__1_material" />
+        <geom group="3" name="procedural__shelf_dairy__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_dairy__2" pos="0.4500000000044354 9.081093166329879e-08 -0.5249999999999999" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_dairy__2_material" />
+        <geom group="3" name="procedural__shelf_dairy__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_dairy__3" pos="0.4500000000044354 9.081093166329879e-08 -0.17499999999999993" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_dairy__3_material" />
+        <geom group="3" name="procedural__shelf_dairy__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_dairy__4" pos="0.4500000000044354 9.081093166329879e-08 0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_dairy__4_material" />
+        <geom group="3" name="procedural__shelf_dairy__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_dairy__5" pos="0.4500000000044354 9.081093166329879e-08 0.5250000000000001" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_dairy__5_material" />
+        <geom group="3" name="procedural__shelf_dairy__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__shelf_snacks__0" pos="-1.2999980000000002 -0.45 0.72" quat="0.7071052811843601 0.0 0.0 0.707108281185553">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_snacks__0_material" />
+      <geom group="3" name="procedural__shelf_snacks__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__shelf_snacks__1" pos="0.9000000000088708 1.8162186310455297e-07 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_snacks__1_material" />
+        <geom group="3" name="procedural__shelf_snacks__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_snacks__2" pos="0.4500000000044355 9.081093166329879e-08 -0.5249999999999999" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_snacks__2_material" />
+        <geom group="3" name="procedural__shelf_snacks__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_snacks__3" pos="0.4500000000044355 9.081093166329879e-08 -0.17499999999999993" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_snacks__3_material" />
+        <geom group="3" name="procedural__shelf_snacks__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_snacks__4" pos="0.4500000000044355 9.081093166329879e-08 0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_snacks__4_material" />
+        <geom group="3" name="procedural__shelf_snacks__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_snacks__5" pos="0.4500000000044355 9.081093166329879e-08 0.5250000000000001" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_snacks__5_material" />
+        <geom group="3" name="procedural__shelf_snacks__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__shelf_personal__0" pos="-1.2999980000000002 -1.45 0.72" quat="0.7071052811843601 0.0 0.0 0.707108281185553">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_personal__0_material" />
+      <geom group="3" name="procedural__shelf_personal__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__shelf_personal__1" pos="0.9000000000088704 1.8162186332659758e-07 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__shelf_personal__1_material" />
+        <geom group="3" name="procedural__shelf_personal__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_personal__2" pos="0.4500000000044353 9.081093188534339e-08 -0.5249999999999999" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_personal__2_material" />
+        <geom group="3" name="procedural__shelf_personal__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_personal__3" pos="0.4500000000044353 9.081093188534339e-08 -0.17499999999999993" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_personal__3_material" />
+        <geom group="3" name="procedural__shelf_personal__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_personal__4" pos="0.4500000000044353 9.081093188534339e-08 0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_personal__4_material" />
+        <geom group="3" name="procedural__shelf_personal__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__shelf_personal__5" pos="0.4500000000044353 9.081093188534339e-08 0.5250000000000001" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.45 0.175 0.02" material="procedural__shelf_personal__5_material" />
+        <geom group="3" name="procedural__shelf_personal__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.45 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__qc_ring__0" pos="-0.17000000000000004 0.0 0.7705" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.038 0.038 0.0005" material="procedural__qc_ring__0_material" />
+    </body>
+    <body name="procedural__qc_pad__0" pos="-0.17 0.0 0.772" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.031 0.031 0.001" material="procedural__qc_pad__0_material" />
+    </body>
+    <body name="procedural__dispatch_conveyor__0" pos="0.19999999999999996 0.85 0.37" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.6 0.225 0.35" material="procedural__dispatch_conveyor__0_material" />
+      <geom group="3" name="procedural__dispatch_conveyor__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.6 0.225 0.35" contype="1" conaffinity="1" friction="0.8 1.0 0.01" />
+    </body>
+    <body name="procedural__packed_tote_1__0" pos="0.75 0.85 0.87" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.07" material="procedural__packed_tote_1__0_material" />
+      <geom group="3" name="procedural__packed_tote_1__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.07" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__packed_tote_2__0" pos="1.3000000000000003 0.85 0.87" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.07" material="procedural__packed_tote_2__0_material" />
+      <geom group="3" name="procedural__packed_tote_2__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.07" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__lane_n__0" pos="0.0 1.25 0.025" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.2 0.035 0.005" material="procedural__lane_n__0_material" />
+      <geom group="3" name="procedural__lane_n__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.2 0.035 0.005" contype="1" conaffinity="1" friction="0.3 0.45 0.01" />
+    </body>
+    <body name="procedural__lane_s__0" pos="0.0 -0.75 0.025" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.2 0.035 0.005" material="procedural__lane_s__0_material" />
+      <geom group="3" name="procedural__lane_s__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.2 0.035 0.005" contype="1" conaffinity="1" friction="0.3 0.45 0.01" />
+    </body>
+    <body name="procedural__lane_e__0" pos="1.1999999999999997 0.25 0.025" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.035 1.0 0.005" material="procedural__lane_e__0_material" />
+      <geom group="3" name="procedural__lane_e__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.035 1.0 0.005" contype="1" conaffinity="1" friction="0.3 0.45 0.01" />
+    </body>
+    <body name="procedural__lane_w__0" pos="-0.95 0.25 0.025" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.035 1.0 0.005" material="procedural__lane_w__0_material" />
+      <geom group="3" name="procedural__lane_w__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.035 1.0 0.005" contype="1" conaffinity="1" friction="0.3 0.45 0.01" />
+    </body>
+    <body name="procedural__pallet_a__0" pos="2.2 -1.6 0.08" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__pallet_a__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="86.39999999999999" pos="0.0 0.0 0.0" diaginertia="7.303679999999999 10.471679999999997 17.567999999999998" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.6 0.5 0.06" material="procedural__pallet_a__0_material" />
+      <geom group="3" name="procedural__pallet_a__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.6 0.5 0.06" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__pallet_a__1" pos="0.0 0.0 0.285" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="274.2336" pos="0.0 0.0 0.0" diaginertia="23.970301920000008 32.481050284800006 47.19596820480001" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.552 0.46 0.225" material="procedural__pallet_a__1_material" />
+        <geom group="3" name="procedural__pallet_a__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.552 0.46 0.225" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__pallet_a__2" pos="0.0 0.0 0.5700000000000001" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="86.39999999999999" pos="0.0 0.0 0.0" diaginertia="7.303679999999999 10.471679999999997 17.567999999999998" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.6 0.5 0.06" material="procedural__pallet_a__2_material" />
+        <geom group="3" name="procedural__pallet_a__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.6 0.5 0.06" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__pallet_a__3" pos="0.0 0.0 0.8550000000000001" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="274.2336" pos="0.0 0.0 0.0" diaginertia="23.970301920000008 32.481050284800006 47.19596820480001" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.552 0.46 0.225" material="procedural__pallet_a__3_material" />
+        <geom group="3" name="procedural__pallet_a__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.552 0.46 0.225" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__pallet_b__0" pos="2.2 0.20000000000000004 0.08" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__pallet_b__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="86.39999999999999" pos="0.0 0.0 0.0" diaginertia="7.303679999999999 10.471679999999997 17.567999999999998" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.6 0.5 0.06" material="procedural__pallet_b__0_material" />
+      <geom group="3" name="procedural__pallet_b__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.6 0.5 0.06" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__pallet_b__1" pos="0.0 0.0 0.285" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="274.2336" pos="0.0 0.0 0.0" diaginertia="23.970301920000008 32.481050284800006 47.19596820480001" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.552 0.46 0.225" material="procedural__pallet_b__1_material" />
+        <geom group="3" name="procedural__pallet_b__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.552 0.46 0.225" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__pallet_b__2" pos="0.0 0.0 0.5700000000000001" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="86.39999999999999" pos="0.0 0.0 0.0" diaginertia="7.303679999999999 10.471679999999997 17.567999999999998" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.6 0.5 0.06" material="procedural__pallet_b__2_material" />
+        <geom group="3" name="procedural__pallet_b__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.6 0.5 0.06" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__pallet_b__3" pos="0.0 0.0 0.8550000000000001" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="274.2336" pos="0.0 0.0 0.0" diaginertia="23.970301920000008 32.481050284800006 47.19596820480001" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.552 0.46 0.225" material="procedural__pallet_b__3_material" />
+        <geom group="3" name="procedural__pallet_b__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.552 0.46 0.225" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__stock_stack__0" pos="-1.38 -2.165 0.12" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__stock_stack__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__0_material" />
+      <geom group="3" name="procedural__stock_stack__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      <body name="procedural__stock_stack__1" pos="0.3799999999999999 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__1_material" />
+        <geom group="3" name="procedural__stock_stack__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__2" pos="0.7599999999999999 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__2_material" />
+        <geom group="3" name="procedural__stock_stack__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__3" pos="0.0 0.33000000000000007 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__3_material" />
+        <geom group="3" name="procedural__stock_stack__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__4" pos="0.3799999999999999 0.33000000000000007 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__4_material" />
+        <geom group="3" name="procedural__stock_stack__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__5" pos="0.7599999999999999 0.33000000000000007 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__5_material" />
+        <geom group="3" name="procedural__stock_stack__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__6" pos="0.0 0.0 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__6_material" />
+        <geom group="3" name="procedural__stock_stack__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__7" pos="0.3799999999999999 0.0 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__7_material" />
+        <geom group="3" name="procedural__stock_stack__7_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__8" pos="0.7599999999999999 0.0 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__8_material" />
+        <geom group="3" name="procedural__stock_stack__8_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__9" pos="0.0 0.33000000000000007 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__9_material" />
+        <geom group="3" name="procedural__stock_stack__9_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__10" pos="0.3799999999999999 0.33000000000000007 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__10_material" />
+        <geom group="3" name="procedural__stock_stack__10_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+      <body name="procedural__stock_stack__11" pos="0.7599999999999999 0.33000000000000007 0.2" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="10.500000000000002" pos="0.0 0.0 0.0" diaginertia="0.11375000000000002 0.1421875 0.1859375" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.175 0.15 0.1" material="procedural__stock_stack__11_material" />
+        <geom group="3" name="procedural__stock_stack__11_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.175 0.15 0.1" contype="1" conaffinity="1" friction="0.45 0.6 0.01" />
+      </body>
+    </body>
+    <body name="procedural__picker_cart__0" pos="0.6 -1.5 0.165" quat="0.968912386131041 0.0 0.0 0.24740409859550103">
+      <joint name="procedural__picker_cart__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="188.39999999999998" pos="0.0 0.0 0.0" diaginertia="10.08725 5.691249999999999 15.699999999999998" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.3 0.4 0.025" material="procedural__picker_cart__0_material" />
+      <geom group="3" name="procedural__picker_cart__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.3 0.4 0.025" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      <body name="procedural__picker_cart__1" pos="0.0 0.0 0.39" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="188.39999999999998" pos="0.0 0.0 0.0" diaginertia="10.08725 5.691249999999999 15.699999999999998" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.3 0.4 0.025" material="procedural__picker_cart__1_material" />
+        <geom group="3" name="procedural__picker_cart__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.3 0.4 0.025" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__2" pos="0.0 0.0 0.7799999999999999" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="188.39999999999998" pos="0.0 0.0 0.0" diaginertia="10.08725 5.691249999999999 15.699999999999998" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.3 0.4 0.025" material="procedural__picker_cart__2_material" />
+        <geom group="3" name="procedural__picker_cart__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.3 0.4 0.025" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__3" pos="-0.2799999752036599 -0.3800005347469264 0.39" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="10.4248" pos="0.0 0.0 0.0" diaginertia="0.5998603666666666 0.5998603666666666 0.0027799466666666665" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.02 0.415" material="procedural__picker_cart__3_material" />
+        <geom group="3" name="procedural__picker_cart__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.02 0.415" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__4" pos="-0.28000015368621944 0.3799999704272268 0.39" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="10.4248" pos="0.0 0.0 0.0" diaginertia="0.5998603666666666 0.5998603666666666 0.0027799466666666665" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.02 0.415" material="procedural__picker_cart__4_material" />
+        <geom group="3" name="procedural__picker_cart__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.02 0.415" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__5" pos="0.28000015368621956 -0.379999970427227 0.39" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="10.4248" pos="0.0 0.0 0.0" diaginertia="0.5998603666666666 0.5998603666666666 0.0027799466666666665" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.02 0.415" material="procedural__picker_cart__5_material" />
+        <geom group="3" name="procedural__picker_cart__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.02 0.415" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__6" pos="0.27999997520365993 0.3800005347469262 0.39" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="10.4248" pos="0.0 0.0 0.0" diaginertia="0.5998603666666666 0.5998603666666666 0.0027799466666666665" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.02 0.415" material="procedural__picker_cart__6_material" />
+        <geom group="3" name="procedural__picker_cart__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.02 0.415" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__7" pos="-0.2799999752036599 -0.3800005347469264 -0.085" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="6.0287999999999995" pos="0.0 0.0 0.0" diaginertia="0.01044992 0.01044992 0.00643072" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.04 0.04 0.06" material="procedural__picker_cart__7_material" />
+        <geom group="3" name="procedural__picker_cart__7_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.04 0.04 0.06" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__8" pos="-0.28000015368621944 0.3799999704272268 -0.085" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="6.0287999999999995" pos="0.0 0.0 0.0" diaginertia="0.01044992 0.01044992 0.00643072" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.04 0.04 0.06" material="procedural__picker_cart__8_material" />
+        <geom group="3" name="procedural__picker_cart__8_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.04 0.04 0.06" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__9" pos="0.28000015368621956 -0.379999970427227 -0.085" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="6.0287999999999995" pos="0.0 0.0 0.0" diaginertia="0.01044992 0.01044992 0.00643072" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.04 0.04 0.06" material="procedural__picker_cart__9_material" />
+        <geom group="3" name="procedural__picker_cart__9_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.04 0.04 0.06" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__10" pos="0.27999997520365993 0.3800005347469262 -0.085" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="6.0287999999999995" pos="0.0 0.0 0.0" diaginertia="0.01044992 0.01044992 0.00643072" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.04 0.04 0.06" material="procedural__picker_cart__10_material" />
+        <geom group="3" name="procedural__picker_cart__10_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.04 0.04 0.06" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__picker_cart__11" pos="-3.2895417534373195e-07 0.37999981379586445 0.7849999999999999" quat="1.0000000000000002 0.0 0.0 0.0">
+        <inertial mass="7.5360000000000005" pos="0.0 0.0 0.0" diaginertia="0.0020096000000000003 0.2270848 0.2270848" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.3 0.02 0.02" material="procedural__picker_cart__11_material" />
+        <geom group="3" name="procedural__picker_cart__11_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.3 0.02 0.02" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+    </body>
+    <body name="cyberwave_ground_plane" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="plane" size="0.0 0.0 0.5" material="cyberwave_ground_plane_material" />
+      <geom group="3" name="cyberwave_ground_plane_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="plane" size="0.0 0.0 0.5" contype="1" conaffinity="1" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__gripper" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__jaw" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__lower_arm" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__shoulder" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__upper_arm" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__base" body2="a23ed7d870004ba8af0ef4d9ea509720__wrist" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__gripper" body2="a23ed7d870004ba8af0ef4d9ea509720__jaw" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__lower_arm" body2="a23ed7d870004ba8af0ef4d9ea509720__wrist" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__shoulder" body2="a23ed7d870004ba8af0ef4d9ea509720__upper_arm" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__upper_arm" body2="a23ed7d870004ba8af0ef4d9ea509720__lower_arm" />
+    <exclude body1="a23ed7d870004ba8af0ef4d9ea509720__wrist" body2="a23ed7d870004ba8af0ef4d9ea509720__gripper" />
+  </contact>
+  <actuator>
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___1" joint="a23ed7d870004ba8af0ef4d9ea509720___1" ctrlrange="-1.91986 1.91986" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___2" joint="a23ed7d870004ba8af0ef4d9ea509720___2" ctrlrange="-1.74533 1.74533" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___3" joint="a23ed7d870004ba8af0ef4d9ea509720___3" ctrlrange="-1.74533 1.5708" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___4" joint="a23ed7d870004ba8af0ef4d9ea509720___4" ctrlrange="-1.65806 1.65806" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___5" joint="a23ed7d870004ba8af0ef4d9ea509720___5" ctrlrange="-2.79253 2.79253" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+    <position name="a23ed7d870004ba8af0ef4d9ea509720___6" joint="a23ed7d870004ba8af0ef4d9ea509720___6" ctrlrange="-0.174533 1.74533" forcerange="-3.5 3.5" kp="50.0" dampratio="1.0" />
+  </actuator>
+  <sensor />
+</mujoco>

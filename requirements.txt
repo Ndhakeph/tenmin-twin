@@ -1,0 +1,5 @@
+# Python >= 3.10 (tested on 3.12). Versions are the ones the eval suite last passed with.
+cyberwave==0.7.6
+mujoco==4.1.0
+numpy==2.5.5
+pillow==13.0.0

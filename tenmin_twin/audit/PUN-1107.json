@@ -1,0 +1,270 @@
+{
+  "order_id": "PUN-1107",
+  "mode": "mujoco physics (cyberwave-exported scene) + cyberwave twin mirror",
+  "environment": "https://cyberwave.com/nishads-workspace/envs/tenmin-twin-dark-store-packing-cell",
+  "duration_s": 85.33,
+  "summary": {
+    "items_ordered": [
+      "MILK",
+      "CHIPS"
+    ],
+    "packed": [
+      "MILK",
+      "CHIPS"
+    ],
+    "rejected": [
+      "WRONG ITEM"
+    ],
+    "verdicts": [
+      {
+        "expected": "MILK",
+        "item_in_tote": "WRONG ITEM",
+        "match": false,
+        "confidence": 1.0,
+        "colour": "red",
+        "pixels": {
+          "white": 0,
+          "yellow": 0,
+          "blue": 0,
+          "red": 348
+        },
+        "evidence": "audit/PUN-1107/00_WRONG_hold.jpg",
+        "attempt": 1,
+        "picked_slot": "WRONG"
+      },
+      {
+        "expected": "MILK",
+        "item_in_tote": "MILK",
+        "match": true,
+        "confidence": 1.0,
+        "colour": "white",
+        "pixels": {
+          "white": 360,
+          "yellow": 0,
+          "blue": 0,
+          "red": 0
+        },
+        "evidence": "audit/PUN-1107/00_MILK_pass.jpg",
+        "attempt": 2,
+        "picked_slot": "MILK"
+      },
+      {
+        "expected": "CHIPS",
+        "item_in_tote": "CHIPS",
+        "match": true,
+        "confidence": 1.0,
+        "colour": "yellow",
+        "pixels": {
+          "white": 0,
+          "yellow": 330,
+          "blue": 0,
+          "red": 0
+        },
+        "evidence": "audit/PUN-1107/01_CHIPS_pass.jpg",
+        "attempt": 1,
+        "picked_slot": "CHIPS"
+      }
+    ],
+    "result": "packed + verified"
+  },
+  "events": [
+    {
+      "ts": "2026-12-05T07:40:17.049+00:00",
+      "step": "order",
+      "item": null,
+      "status": "info",
+      "items": "MILK,CHIPS",
+      "inject_error": true
+    },
+    {
+      "ts": "2026-12-05T07:40:22.179+00:00",
+      "step": "home",
+      "item": null,
+      "status": "ok"
+    },
+    {
+      "ts": "2026-12-05T07:40:22.180+00:00",
+      "step": "inject_err",
+      "item": "MILK",
+      "status": "info",
+      "picking": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:40:23.282+00:00",
+      "step": "aim",
+      "item": "MILK",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:40:27.422+00:00",
+      "step": "grip",
+      "item": "MILK",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:40:36.583+00:00",
+      "step": "stage_qc",
+      "item": "MILK",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:40:36.676+00:00",
+      "step": "verify",
+      "item": "MILK",
+      "status": "HOLD",
+      "seen": "WRONG ITEM",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1107/00_WRONG_hold.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:40:37.199+00:00",
+      "step": "alert",
+      "item": null,
+      "status": "info",
+      "sent": "cyberwave"
+    },
+    {
+      "ts": "2026-12-05T07:40:37.199+00:00",
+      "step": "human",
+      "item": "MILK",
+      "status": "info",
+      "decision": "reject"
+    },
+    {
+      "ts": "2026-12-05T07:40:38.293+00:00",
+      "step": "aim",
+      "item": "MILK",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:40:42.439+00:00",
+      "step": "grip",
+      "item": "MILK",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:40:48.282+00:00",
+      "step": "place",
+      "item": "MILK",
+      "status": "ok",
+      "into": "reject",
+      "physics_truth": "inside"
+    },
+    {
+      "ts": "2026-12-05T07:40:48.282+00:00",
+      "step": "re_pick",
+      "item": "MILK",
+      "status": "retry",
+      "attempt": 2
+    },
+    {
+      "ts": "2026-12-05T07:40:49.381+00:00",
+      "step": "aim",
+      "item": "MILK",
+      "status": "ok",
+      "at": "MILK"
+    },
+    {
+      "ts": "2026-12-05T07:40:53.513+00:00",
+      "step": "grip",
+      "item": "MILK",
+      "status": "ok",
+      "at": "MILK"
+    },
+    {
+      "ts": "2026-12-05T07:41:02.695+00:00",
+      "step": "stage_qc",
+      "item": "MILK",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:41:02.724+00:00",
+      "step": "verify",
+      "item": "MILK",
+      "status": "PASS",
+      "seen": "MILK",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1107/00_MILK_pass.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:41:03.822+00:00",
+      "step": "aim",
+      "item": "MILK",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:41:07.974+00:00",
+      "step": "grip",
+      "item": "MILK",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:41:13.822+00:00",
+      "step": "place",
+      "item": "MILK",
+      "status": "ok",
+      "into": "tote",
+      "physics_truth": "inside"
+    },
+    {
+      "ts": "2026-12-05T07:41:16.433+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "CHIPS"
+    },
+    {
+      "ts": "2026-12-05T07:41:20.554+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "CHIPS"
+    },
+    {
+      "ts": "2026-12-05T07:41:29.722+00:00",
+      "step": "stage_qc",
+      "item": "CHIPS",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:41:29.752+00:00",
+      "step": "verify",
+      "item": "CHIPS",
+      "status": "PASS",
+      "seen": "CHIPS",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1107/01_CHIPS_pass.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:41:30.858+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:41:34.991+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:41:40.854+00:00",
+      "step": "place",
+      "item": "CHIPS",
+      "status": "ok",
+      "into": "tote",
+      "physics_truth": "inside"
+    }
+  ]
+}

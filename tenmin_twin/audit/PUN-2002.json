@@ -1,0 +1,193 @@
+{
+  "order_id": "PUN-2002",
+  "mode": "mujoco physics (cyberwave-exported scene)",
+  "environment": "https://cyberwave.com/nishads-workspace/envs/tenmin-twin-dark-store-packing-cell",
+  "duration_s": 13.49,
+  "summary": {
+    "items_ordered": [
+      "SOAP"
+    ],
+    "packed": [
+      "SOAP"
+    ],
+    "rejected": [
+      "WRONG ITEM"
+    ],
+    "verdicts": [
+      {
+        "expected": "SOAP",
+        "item_in_tote": "WRONG ITEM",
+        "match": false,
+        "confidence": 1.0,
+        "colour": "red",
+        "pixels": {
+          "white": 0,
+          "yellow": 0,
+          "blue": 0,
+          "red": 348
+        },
+        "evidence": "audit/PUN-2002/00_WRONG_hold.jpg",
+        "attempt": 1,
+        "picked_slot": "WRONG"
+      },
+      {
+        "expected": "SOAP",
+        "item_in_tote": "SOAP",
+        "match": true,
+        "confidence": 1.0,
+        "colour": "blue",
+        "pixels": {
+          "white": 0,
+          "yellow": 0,
+          "blue": 342,
+          "red": 0
+        },
+        "evidence": "audit/PUN-2002/00_SOAP_pass.jpg",
+        "attempt": 2,
+        "picked_slot": "SOAP"
+      }
+    ],
+    "result": "packed + verified"
+  },
+  "events": [
+    {
+      "ts": "2026-12-05T08:07:04.729+00:00",
+      "step": "order",
+      "item": null,
+      "status": "info",
+      "items": "SOAP",
+      "inject_error": true
+    },
+    {
+      "ts": "2026-12-05T08:07:05.522+00:00",
+      "step": "home",
+      "item": null,
+      "status": "ok"
+    },
+    {
+      "ts": "2026-12-05T08:07:05.522+00:00",
+      "step": "inject_err",
+      "item": "SOAP",
+      "status": "info",
+      "picking": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T08:07:05.742+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T08:07:06.611+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T08:07:08.560+00:00",
+      "step": "stage_qc",
+      "item": "SOAP",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T08:07:08.566+00:00",
+      "step": "verify",
+      "item": "SOAP",
+      "status": "HOLD",
+      "seen": "WRONG ITEM",
+      "conf": 1.0,
+      "evidence": "audit/PUN-2002/00_WRONG_hold.jpg"
+    },
+    {
+      "ts": "2026-12-05T08:07:10.098+00:00",
+      "step": "human",
+      "item": "SOAP",
+      "status": "info",
+      "decision": "reject"
+    },
+    {
+      "ts": "2026-12-05T08:07:10.329+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T08:07:11.196+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T08:07:12.453+00:00",
+      "step": "place",
+      "item": "SOAP",
+      "status": "ok",
+      "into": "reject",
+      "physics_truth": "inside"
+    },
+    {
+      "ts": "2026-12-05T08:07:12.453+00:00",
+      "step": "re_pick",
+      "item": "SOAP",
+      "status": "retry",
+      "attempt": 2
+    },
+    {
+      "ts": "2026-12-05T08:07:12.682+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "SOAP"
+    },
+    {
+      "ts": "2026-12-05T08:07:13.579+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "SOAP"
+    },
+    {
+      "ts": "2026-12-05T08:07:15.506+00:00",
+      "step": "stage_qc",
+      "item": "SOAP",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T08:07:15.512+00:00",
+      "step": "verify",
+      "item": "SOAP",
+      "status": "PASS",
+      "seen": "SOAP",
+      "conf": 1.0,
+      "evidence": "audit/PUN-2002/00_SOAP_pass.jpg"
+    },
+    {
+      "ts": "2026-12-05T08:07:15.735+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T08:07:16.630+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T08:07:17.889+00:00",
+      "step": "place",
+      "item": "SOAP",
+      "status": "ok",
+      "into": "tote",
+      "physics_truth": "inside"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "order_id": "PUN-1105",
+  "mode": "mujoco physics (cyberwave-exported scene)",
+  "environment": "https://cyberwave.com/nishads-workspace/envs/tenmin-twin-dark-store-packing-cell",
+  "duration_s": 9.24,
+  "summary": {
+    "items_ordered": [
+      "CHIPS",
+      "SOAP"
+    ],
+    "packed": [
+      "CHIPS",
+      "SOAP"
+    ],
+    "rejected": [
+      "WRONG ITEM"
+    ],
+    "verdicts": [
+      {
+        "expected": "CHIPS",
+        "item_in_tote": "WRONG ITEM",
+        "match": false,
+        "confidence": 1.0,
+        "colour": "red",
+        "pixels": {
+          "white": 0,
+          "yellow": 0,
+          "blue": 0,
+          "red": 348
+        },
+        "evidence": "audit/PUN-1105/00_WRONG_hold.jpg",
+        "attempt": 1,
+        "picked_slot": "WRONG"
+      },
+      {
+        "expected": "CHIPS",
+        "item_in_tote": "CHIPS",
+        "match": true,
+        "confidence": 1.0,
+        "colour": "yellow",
+        "pixels": {
+          "white": 0,
+          "yellow": 330,
+          "blue": 0,
+          "red": 0
+        },
+        "evidence": "audit/PUN-1105/00_CHIPS_pass.jpg",
+        "attempt": 2,
+        "picked_slot": "CHIPS"
+      },
+      {
+        "expected": "SOAP",
+        "item_in_tote": "SOAP",
+        "match": true,
+        "confidence": 1.0,
+        "colour": "blue",
+        "pixels": {
+          "white": 0,
+          "yellow": 0,
+          "blue": 342,
+          "red": 0
+        },
+        "evidence": "audit/PUN-1105/01_SOAP_pass.jpg",
+        "attempt": 1,
+        "picked_slot": "SOAP"
+      }
+    ],
+    "result": "packed + verified"
+  },
+  "events": [
+    {
+      "ts": "2026-12-05T07:39:47.004+00:00",
+      "step": "order",
+      "item": null,
+      "status": "info",
+      "items": "CHIPS,SOAP",
+      "inject_error": true
+    },
+    {
+      "ts": "2026-12-05T07:39:47.782+00:00",
+      "step": "home",
+      "item": null,
+      "status": "ok"
+    },
+    {
+      "ts": "2026-12-05T07:39:47.782+00:00",
+      "step": "inject_err",
+      "item": "CHIPS",
+      "status": "info",
+      "picking": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:39:47.893+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:39:48.326+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "WRONG"
+    },
+    {
+      "ts": "2026-12-05T07:39:49.289+00:00",
+      "step": "stage_qc",
+      "item": "CHIPS",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:39:49.357+00:00",
+      "step": "verify",
+      "item": "CHIPS",
+      "status": "HOLD",
+      "seen": "WRONG ITEM",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1105/00_WRONG_hold.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:39:49.357+00:00",
+      "step": "human",
+      "item": "CHIPS",
+      "status": "info",
+      "decision": "reject"
+    },
+    {
+      "ts": "2026-12-05T07:39:49.466+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:49.904+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:50.525+00:00",
+      "step": "place",
+      "item": "CHIPS",
+      "status": "ok",
+      "into": "reject",
+      "physics_truth": "inside"
+    },
+    {
+      "ts": "2026-12-05T07:39:50.525+00:00",
+      "step": "re_pick",
+      "item": "CHIPS",
+      "status": "retry",
+      "attempt": 2
+    },
+    {
+      "ts": "2026-12-05T07:39:50.633+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "CHIPS"
+    },
+    {
+      "ts": "2026-12-05T07:39:51.068+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "CHIPS"
+    },
+    {
+      "ts": "2026-12-05T07:39:52.032+00:00",
+      "step": "stage_qc",
+      "item": "CHIPS",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:39:52.053+00:00",
+      "step": "verify",
+      "item": "CHIPS",
+      "status": "PASS",
+      "seen": "CHIPS",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1105/00_CHIPS_pass.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:39:52.162+00:00",
+      "step": "aim",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:52.602+00:00",
+      "step": "grip",
+      "item": "CHIPS",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:53.222+00:00",
+      "step": "place",
+      "item": "CHIPS",
+      "status": "ok",
+      "into": "tote",
+      "physics_truth": "inside"
+    },
+    {
+      "ts": "2026-12-05T07:39:53.484+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "SOAP"
+    },
+    {
+      "ts": "2026-12-05T07:39:53.919+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "SOAP"
+    },
+    {
+      "ts": "2026-12-05T07:39:54.890+00:00",
+      "step": "stage_qc",
+      "item": "SOAP",
+      "status": "ok",
+      "arm": "parked"
+    },
+    {
+      "ts": "2026-12-05T07:39:54.907+00:00",
+      "step": "verify",
+      "item": "SOAP",
+      "status": "PASS",
+      "seen": "SOAP",
+      "conf": 1.0,
+      "evidence": "audit/PUN-1105/01_SOAP_pass.jpg"
+    },
+    {
+      "ts": "2026-12-05T07:39:55.016+00:00",
+      "step": "aim",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:55.450+00:00",
+      "step": "grip",
+      "item": "SOAP",
+      "status": "ok",
+      "at": "qc"
+    },
+    {
+      "ts": "2026-12-05T07:39:56.083+00:00",
+      "step": "place",
+      "item": "SOAP",
+      "status": "ok",
+      "into": "tote",
+      "physics_truth": "inside"
+    }
+  ]
+}

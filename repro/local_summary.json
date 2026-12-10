@@ -1,0 +1,62 @@
+{
+  "commands": [
+    {
+      "variant": "export as-is",
+      "close_cmd_deg": -10.0,
+      "angle_at_first_contact_deg": 8.77,
+      "angle_at_end_of_lift_deg": 8.82,
+      "cube_lift_mm": 77.4,
+      "log": "repro/joint_log_local_-10.txt"
+    },
+    {
+      "variant": "export as-is",
+      "close_cmd_deg": 5.0,
+      "angle_at_first_contact_deg": 8.8,
+      "angle_at_end_of_lift_deg": 8.87,
+      "cube_lift_mm": 77.6,
+      "log": "repro/joint_log_local_+5.txt"
+    },
+    {
+      "variant": "export as-is",
+      "close_cmd_deg": 1.0,
+      "angle_at_first_contact_deg": 8.6,
+      "angle_at_end_of_lift_deg": 8.83,
+      "cube_lift_mm": 77.5,
+      "log": "repro/joint_log_local_+1.txt"
+    }
+  ],
+  "one_change_at_a_time": [
+    {
+      "variant": "export as-is",
+      "close_cmd_deg": 5.0,
+      "angle_at_first_contact_deg": 8.8,
+      "angle_at_end_of_lift_deg": 8.87,
+      "cube_lift_mm": 77.6,
+      "log": null
+    },
+    {
+      "variant": "grip torque limit 3.5 -> 35 Nm",
+      "close_cmd_deg": 5.0,
+      "angle_at_first_contact_deg": 8.8,
+      "angle_at_end_of_lift_deg": 8.87,
+      "cube_lift_mm": 77.6,
+      "log": null
+    },
+    {
+      "variant": "finger pads: generic soft contact",
+      "close_cmd_deg": 5.0,
+      "angle_at_first_contact_deg": 7.06,
+      "angle_at_end_of_lift_deg": 5.29,
+      "cube_lift_mm": 77.6,
+      "log": null
+    },
+    {
+      "variant": "finger pads: no collision",
+      "close_cmd_deg": 5.0,
+      "angle_at_first_contact_deg": null,
+      "angle_at_end_of_lift_deg": 5.11,
+      "cube_lift_mm": -2.1,
+      "log": null
+    }
+  ]
+}

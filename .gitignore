@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+.venv*/
+__pycache__/
+*.pyc
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local-only working material (build notes, debug renders, scratch runs)
+.local/
+PUBLISH_NOTES.md
+pip-freeze.txt
+
+# Logs (repro joint logs are kept on purpose)
+*.log
+!repro/joint_log*.txt
+
+# Sim artifacts: robot meshes are fetched, not committed (see tenmin_twin/scene/fetch_assets.sh)
+tenmin_twin/scene/assets/*.stl
+*.mjb
+*.npz
+*.h5
+*.ckpt
+
+# Scratch audit runs (committed evidence uses the PUN- prefix)
+tenmin_twin/audit/*
+!tenmin_twin/audit/PUN-*
